@@ -12,7 +12,7 @@ there environment since its a platformed based game there will be platforms and 
 
  ----------------------------------------------------------------------------------------------------
 #Controls:#  
-## the player controls are as followed;## 
+the player controls are as followed; 
    
 Use the *(arrow keys) to move:  Up=jump, left=left, right=right, down=duck, complex buttons(the ninja can cliff hang on a ledge of a platform, how they do this is by walking into a platform and pressing 'W' to cling onto the wall, then the ninja can either pop down with 'S', or up with 'W'+ 'up'
 
