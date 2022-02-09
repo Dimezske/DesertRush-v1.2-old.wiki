@@ -1,7 +1,9 @@
 Welcome to the DesertRush-v1.2 wiki!
 this file will wiki will tell you about the game and the mechanisms inside of the game first off we will tell you that the game was made using phaser 3 webpack and that it is a plat-former game, it is also going to be a multiplayer game first of all we will talk about the ideology of the game in here so lets get down to the virtual process of explaining in this wiki 
 
-# DesertRush#:____________________________________________________
+# DesertRush#:
+***
+
 
 #Ideology:# 
 
