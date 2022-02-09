@@ -8,6 +8,8 @@ this file will wiki will tell you about the game and the mechanisms inside of th
 the general gist of this game is that it is based in a desert and the character you have is a 
 Desert Warrior or a desert Ninja;
 there environment since its a platformed based game there will be platforms and platformed ground as the warrior goes through the game the character will collect balls and gems and also there will be weapons the first weapon the desert ninja will get is a palm stick so that the player can attack then after then the player progresses and the player will upgrade there weapons and further on collecting stuff like scimitar swords and also with a good combat feat the player can collect creates opening them with attacking them with what ever weapon the player has and the creates will produce weapons from the military so that the player can equip weapons such as guns more-so as the player progresses oh did i mention that there will be baddies along the way and also encountering Monsters such as small cuddly not so cuddly monsters that attack you and that said with the progression of monsters there will be bigger and badder monsters as well as baddies with guns, with all this said there's something left out oh did i mention that there will be shop stalls set up so that the player can collect items with there gems and balls to collect silver coins or bronze or bras or even gold coins that even more so have a collection of items that can be put into the desert ninjas back packs that they find and can also upgrade so that they can barter with other desert ninjas now this is enough said, i forgot that there are magic gifts too, spells that the desert ninjas can cast when they get enough experience points that is, now lets get down to it.
+
+
  ----------------------------------------------------------------------------------------------------
 #Controls:#  
 ## the player controls are as followed;## 
@@ -22,7 +24,7 @@ further down with have looting, this is where the player can collect miscellaneo
 with baddies this is obvious the ninja collect guns and melee weapons and grenade from the baddie and also collect compound security keys(this is special because it generates a key pair file that can access Intel and operate JSON data of whats inside of a compound) and these keys can open stuff like security gates etc.
 
 
-the desert warrior can also open bartering with the player and also the player can collect wood and make a campsite during night time to project themself while chatting or being away from the keyboard### 
+the desert warrior can also open bartering with the player and also the player can collect wood and make a campsite during night time to project themself while chatting or being away from the keyboard
 
 
 
